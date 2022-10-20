@@ -15,4 +15,3 @@ Passwort: geheim
 Glassfish Admin login
 User: admin
 Passwort: geheim
-
